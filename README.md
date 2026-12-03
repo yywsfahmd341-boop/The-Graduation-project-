@@ -39,9 +39,21 @@ The goal is to extract meaningful insights into terrorism trends and their human
 - [Clean and preprocess the dataset using Python to improve data quality and consistency.]  
 - [Perform Exploratory Data Analysis (EDA), Feature Engineering, and Statistical Analysis to identify important patterns and trends.]  
 - [Use SQL to store, query, and analyze terrorism data and extract meaningful insights.]  
-- [Develop interactive Power BI dashboards to visualize trends, geographical distributions, attack characteristics, and their impact.]  
+- [Develop interactive Power BI and Tableau dashboards to visualize trends, geographical distributions, attack characteristics, and their impact.]  
 
->  **Final Deliverable:** [Describe the final output of the project]
+>  **Final Deliverable:** 
+[
+A complete data analytics project consisting of:
+
+A cleaned and preprocessed GTD dataset.
+
+Python notebooks covering data analysis, feature engineering, statistical analysis, and visualizations.
+
+A SQL database with queries for data analysis and insights.
+
+Interactive Power BI and Tableau dashboards presenting key findings, trends, and visual insights.
+
+A final report summarizing the project's methodology, analysis, and key findings.]
 
 ---
 
