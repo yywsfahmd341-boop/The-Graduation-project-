@@ -35,11 +35,11 @@ The goal is to extract meaningful insights into terrorism trends and their human
 ---
 
 ##  Project Scope
-- [Scope item 1]  
-- [Scope item 2]  
-- [Scope item 3]  
-- [Scope item 4]  
-- [Scope item 5]  
+- [Analyze global terrorist incidents recorded in the GTD dataset from 2000 to 2017.]  
+- [Clean and preprocess the dataset using Python to improve data quality and consistency.]  
+- [Perform Exploratory Data Analysis (EDA), Feature Engineering, and Statistical Analysis to identify important patterns and trends.]  
+- [Use SQL to store, query, and analyze terrorism data and extract meaningful insights.]  
+- [Develop interactive Power BI dashboards to visualize trends, geographical distributions, attack characteristics, and their impact.]  
 
 >  **Final Deliverable:** [Describe the final output of the project]
 
