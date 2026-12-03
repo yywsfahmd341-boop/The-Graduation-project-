@@ -41,20 +41,14 @@ The goal is to extract meaningful insights into terrorism trends and their human
 - [Use SQL to store, query, and analyze terrorism data and extract meaningful insights.]  
 - [Develop interactive Power BI and Tableau dashboards to visualize trends, geographical distributions, attack characteristics, and their impact.]  
 
->  **Final Deliverable:** 
-[
+> **Final Deliverable:**
+
 A complete data analytics project consisting of:
-
-A cleaned and preprocessed GTD dataset.
-
-Python notebooks covering data analysis, feature engineering, statistical analysis, and visualizations.
-
-A SQL database with queries for data analysis and insights.
-
-Interactive Power BI and Tableau dashboards presenting key findings, trends, and visual insights.
-
-A final report summarizing the project's methodology, analysis, and key findings.]
-
+- A cleaned and preprocessed GTD dataset.
+- Python notebooks covering data analysis, feature engineering, statistical analysis, and visualizations.
+- A SQL database with queries for data analysis and insights.
+- Interactive Power BI and Tableau dashboards presenting key findings, trends, and visual insights.
+- A final report summarizing the project's methodology, analysis, and key findings.
 ---
 
 ## Project Plan (5 Weeks)
