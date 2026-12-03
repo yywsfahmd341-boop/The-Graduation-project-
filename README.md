@@ -55,7 +55,7 @@ The goal is to extract meaningful insights into terrorism trends and their human
 
 2. Moaz Ahmed
 
-- Completed the Feature Engineering part.
+- Completed the Feature Engineering part and Statistical Analysis.
 
 3. Magda Tarek
 
