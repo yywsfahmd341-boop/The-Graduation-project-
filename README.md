@@ -81,13 +81,38 @@ Completed the SQL Data Preprocessing.
 Completed the SQL Insights and Analysis. 
 
 
-### Week 3 — [Title]
-- [Task]  
+### Week 3 — [Power BI Semantic Modeling & Executive Reporting]
+Rania Fawzy: Built the Power BI Star Schema (Fact_Incidents + 7 dimensions), engineered the shared DAX measure layer, and designed all 4 report pages:
+- Overview
+- Geo & Hotspots
+- Tactics & Weapons
+- Groups & Severity
 
+Mazen Walid: Assisted with Power BI DAX KPI reconciliation, cross-filter validation, and executive layout alignment.
 
-### Week 4 — [Title]
-- [Task]  
+Youssef Ahmed: Audited Power BI KPI totals against global_cleaned.csv and documented the fractional injury rounding variance.
 
+Moaz Ahmed: Validated SQL warehouse outputs against Power BI regional, tactical, and severity slicers.
+
+Magda Tarek: Designed the analytical structure and chart specifications for the Tableau executive suite.
+
+### Week 4 — [Tableau Executive Suite & Cross-Platform QA]
+- [Mazen Walid: Architected the 4-page Tableau executive suite (Overview, Geospatial, Tactics, and Perpetrators), including interactive navigation/filter drawers and an Ultra-HD visual layout.
+
+Magda Tarek: Co-developed Tableau dashboards, interactive tooltips, visual encodings, and page-level polish alongside Mazen.
+
+Rania Fawzy: Finalized Power BI slicer reset actions, dynamic headline cards, and end-to-end visual QA.
+
+Youssef Ahmed: Verified Python-to-BI data consistency and finalized reproducible pipeline assertions.
+
+Moaz Ahmed: Completed final SQL query optimization and cross-checked statistical and SQL insights across all views]  
+
+### Week 5 — Ministerial Presentation, Technical Documentation & Final Delivery
+- Mazen Walid: Designed the ministerial PowerPoint presentation, featuring an interactive Morph roadmap, live dashboard launchpad, and executive storytelling. Led final repository and infographic packaging.
+- Magda Tarek: Co-developed presentation slides, refined the executive narrative, and supported final deck QA.
+- Rania Fawzy: Contributed Power BI visuals, semantic model diagrams, and KPI audit tables to the technical report and presentation.
+- Youssef Ahmed: Finalized Python pipeline documentation, the data dictionary, and data-quality validation tables.
+- Moaz Ahmed: Finalized SQL warehouse documentation, the analytical findings summary, and strategic policy recommendations.
 
 ### Week 5 — [Title]
 - [Task]  
