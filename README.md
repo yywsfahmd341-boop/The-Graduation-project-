@@ -114,5 +114,3 @@ Moaz Ahmed: Completed final SQL query optimization and cross-checked statistical
 - Youssef Ahmed: Finalized Python pipeline documentation, the data dictionary, and data-quality validation tables.
 - Moaz Ahmed: Finalized SQL warehouse documentation, the analytical findings summary, and strategic policy recommendations.
 
-### Week 5 — [Title]
-- [Task]  
