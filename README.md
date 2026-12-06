@@ -112,5 +112,27 @@ Moaz Ahmed: Completed final SQL query optimization and cross-checked statistical
 - Magda Tarek: Co-developed presentation slides, refined the executive narrative, and supported final deck QA.
 - Rania Fawzy: Contributed Power BI visuals, semantic model diagrams, and KPI audit tables to the technical report and presentation.
 - Youssef Ahmed: Finalized Python pipeline documentation, the data dictionary, and data-quality validation tables.
+
+---
+
+## 📊 Dataset Source
+
+This project uses the **Global Terrorism Database (GTD)**, an open-source dataset developed by the National Consortium for the Study of Terrorism and Responses to Terrorism (START) at the University of Maryland.
+
+The dataset contains detailed information about terrorist incidents worldwide, including attack dates, locations, targets, weapons, perpetrators, and casualties.
+
+**Dataset Information:**
+- **Dataset Name:** Global Terrorism Database (GTD)
+- **Original Source:** START – University of Maryland
+- **Dataset Platform:** Kaggle
+- **Time Period Used:** 2000–2017
+- **Geographical Coverage:** Worldwide
+
+**Dataset Links:**
+- [Download Dataset – Kaggle](https://www.kaggle.com/datasets/START-UMD/gtd)
+- [Official GTD Website](https://www.start.umd.edu/gtd)
+- [GTD Codebook & Methodology](https://www.start.umd.edu/using-gtd)
+
+**Note:** This project focuses specifically on terrorist incidents recorded between 2000 and 2017.
 - Moaz Ahmed: Finalized SQL warehouse documentation, the analytical findings summary, and strategic policy recommendations.
 
