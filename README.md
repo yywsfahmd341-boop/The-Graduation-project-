@@ -112,7 +112,7 @@ Moaz Ahmed: Completed final SQL query optimization and cross-checked statistical
 - Magda Tarek: Co-developed presentation slides, refined the executive narrative, and supported final deck QA.
 - Rania Fawzy: Contributed Power BI visuals, semantic model diagrams, and KPI audit tables to the technical report and presentation.
 - Youssef Ahmed: Finalized Python pipeline documentation, the data dictionary, and data-quality validation tables.
-
+- Moaz Ahmed: Finalized SQL warehouse documentation, the analytical findings summary, and strategic policy recommendations.
 ---
 
 ## 📊 Dataset Source
@@ -134,5 +134,4 @@ The dataset contains detailed information about terrorist incidents worldwide, i
 - [GTD Codebook & Methodology](https://www.start.umd.edu/using-gtd)
 
 **Note:** This project focuses specifically on terrorist incidents recorded between 2000 and 2017.
-- Moaz Ahmed: Finalized SQL warehouse documentation, the analytical findings summary, and strategic policy recommendations.
 
